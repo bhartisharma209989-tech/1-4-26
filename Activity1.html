@@ -1,0 +1,93 @@
+
+<html>
+<head>
+  <title>CSS Positioning Demo</title>
+  <style>
+    body {
+      height: 2000px; /* scroll ke liye */
+      font-family: Arial;
+    }
+
+    .box {
+      width: 120px;
+      height: 120px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 10px;
+    }
+
+    /* STATIC */
+    .static {
+      position: static;
+      background: gray;
+    }
+
+    /* RELATIVE */
+    .relative {
+      position: relative;
+      top: 20px;
+      left: 20px;
+      background: blue;
+    }
+
+    /* ABSOLUTE (inside parent) */
+    .parent {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      background: lightgray;
+      margin-top: 50px;
+    }
+
+    .absolute {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: red;
+    }
+
+    /* FIXED */
+    .fixed {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: green;
+    }
+
+    /* STICKY */
+    .sticky {
+      position: sticky;
+      top: 0;
+      background: purple;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>CSS Positioning Demo</h2>
+
+  <!-- STATIC -->
+  <div class="box static">Static</div>
+
+  <!-- RELATIVE -->
+  <div class="box relative">Relative</div>
+
+  <!-- ABSOLUTE -->
+  <div class="parent">
+    Parent
+    <div class="box absolute">Absolute</div>
+  </div>
+
+  <!-- STICKY -->
+  <div class="box sticky">Sticky</div>
+
+ 
+
+  <!-- FIXED -->
+  <div class="box fixed">Fixed</div>
+
+</body>
+</html>
